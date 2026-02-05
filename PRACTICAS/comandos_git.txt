@@ -1,0 +1,34 @@
+Comandos básicos de Git
+1. Crear una nueva rama en local y cambiarse a ella
+   git checkout -b nombre-de-la-rama
+ 
+2. Subir la rama a remoto (y vincularla)
+   git push -u origin nombre-de-la-rama
+
+3. Ver en qué rama estás
+   git branch
+
+4. Cambiar de rama
+   git checkout nombre-de-la-rama
+
+5. Guardar y subir tus cambios
+   git add .
+   git commit -m "Mensaje descriptivo del cambio"
+   git push
+
+6. Actualizar tu rama con los últimos cambios del main
+   (hacer dentro de la rama ELEGIDA)
+   git checkout main
+   git pull
+   git checkout nombre-de-la-rama
+   git merge main
+  
+7. Hacer merge de tu rama al main (una vez finalizada la tarea)
+   git checkout main
+   git pull
+   git merge nombre-de-la-rama
+   git push
+
+8. Eliminar la rama (opcional, después del merge)
+   git branch -d nombre-de-la-rama
+   git push origin --delete nombre-de-la-rama
